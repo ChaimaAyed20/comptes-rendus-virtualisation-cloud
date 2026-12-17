@@ -7,4 +7,5 @@ Classe : ING3 Groupe C
 - LAB05 : Création et déploiement d’une image Docker pour une application Web
 - LAB06 : Conteneurisation d’une pile LAMP (Linux Apache – PHP – MySQL)
 - LAB07 : Amazon Elastic Compute Cloud (EC2)
+- LAB08 : Amazon Virtual Private Cloud (VPC)
 - Évaluation Docker-compose : Node.js et MongoDB avec Docker Compose
